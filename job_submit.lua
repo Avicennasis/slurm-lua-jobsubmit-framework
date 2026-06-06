@@ -48,7 +48,7 @@ function slurm_job_action(action, job_desc, job_rec, part_list, submit_uid) -- l
             else
               slurm.log_info("check "..modname)
               ret = m.slurm_job_modify(job_desc, job_rec, part_list, submit_uid)
-              slurm.log_info("ret="..ret.." succes=("..slurm.SUCCESS..")")
+              slurm.log_info("ret="..ret.." success=("..slurm.SUCCESS..")")
             end
             if ret ~= slurm.SUCCESS then
                 return ret
